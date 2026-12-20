@@ -1,10 +1,16 @@
+<p align="center">
+  <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
+</p>
+
+<p align="center">
+  <img src="./docs/media/scanlines.webp" width="100%" alt="FPGA 板通过橙色网线发送一幅灯塔图像，接收端把图像行拼成完整画面。">
+</p>
+
 <div align="center">
 
 # UDP Vision Console
 
 **面向 FPGA 图像流的桌面接收、重建与观察工具。**
-
-[English](README.md) · **简体中文**
 
 [![CI](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

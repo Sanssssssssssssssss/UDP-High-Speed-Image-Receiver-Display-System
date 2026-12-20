@@ -1,10 +1,16 @@
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <img src="./docs/media/scanlines.webp" width="100%" alt="An FPGA board streams rows of a lighthouse image over Ethernet to a desktop receiver.">
+</p>
+
 <div align="center">
 
 # UDP Vision Console
 
 **FPGA image streams, reconstructed and inspected on the desktop.**
-
-**English** · [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
