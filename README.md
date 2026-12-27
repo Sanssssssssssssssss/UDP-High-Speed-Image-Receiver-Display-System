@@ -1,4 +1,10 @@
 <p align="center">
+  <img src="./docs/media/wordmark.svg" width="360" alt="">
+</p>
+
+<h1 align="center">UDP Vision Console</h1>
+
+<p align="center">
   <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
@@ -6,35 +12,34 @@
   <img src="./docs/media/scanlines.webp" width="100%" alt="An FPGA board streams rows of a lighthouse image over Ethernet to a desktop receiver.">
 </p>
 
+<p align="center">
+  <strong>Rebuild a 400 × 400 frame from rows of RGB565 pixels.</strong><br>
+  Try the built-in UDP loopback before connecting an FPGA.
+</p>
+
+<p align="center">
+  <a href="#quick-start"><strong>Try the demo</strong></a> &nbsp;·&nbsp; <a href="docs/BUILDING.md">Build</a> &nbsp;·&nbsp; <a href="docs/PROTOCOL.md">Protocol</a> &nbsp;·&nbsp; <a href="docs/ARCHITECTURE.md">Architecture</a>
+</p>
+
+## Local loopback
+
+![Current desktop console receiving the local demo](docs/images/console-demo.png)
+
+*Windows loopback run on 2026-09-30 with the bundled reference image. The counters describe that instant on the host PC. FPGA throughput requires a hardware test.*
+
+> **Active version: `main`.** The latest pipeline, desktop controls, inference
+> integration and repository cleanup have been merged from `Post-Train`.
+
+## What works today
+
 <div align="center">
-
-# UDP Vision Console
-
-**FPGA image streams, reconstructed and inspected on the desktop.**
 
 [![CI](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![C++14](https://img.shields.io/badge/C%2B%2B-14-00599C)
 ![Qt Widgets](https://img.shields.io/badge/UI-Qt_Widgets-41CD52)
 
-[Quick start](#quick-start) · [Build](docs/BUILDING.md) · [Architecture](docs/ARCHITECTURE.md) · [Protocol](docs/PROTOCOL.md) · [Contribute](CONTRIBUTING.md)
-
 </div>
-
-A Qt/C++ desktop application for receiving RGB565 image streams over UDP,
-reconstructing frames, adjusting images, saving snapshots and recording video.
-Optional ONNX detection runs on a separate worker. A built-in loopback sender
-exercises the complete receive/display path without an FPGA.
-
-> **Active version: `main`.** The latest pipeline, desktop controls, inference
-> integration and repository cleanup have been merged from `Post-Train`.
-
-![Current desktop console receiving the local demo](docs/images/console-demo.png)
-
-*Captured from the Windows application on 2026-09-30 using the existing reference
-image over loopback UDP. Counters are a momentary demo observation, not a hardware benchmark.*
-
-## What works today
 
 | Area | Implementation |
 | --- | --- |
@@ -150,6 +155,8 @@ for the embedded side. Original repository illustrations are retained:
 ![Earlier application UI](https://github.com/user-attachments/assets/1b500a7e-a768-4983-a153-92b2502a554b)
 
 </details>
+
+[Contribute](CONTRIBUTING.md)
 
 ## License
 

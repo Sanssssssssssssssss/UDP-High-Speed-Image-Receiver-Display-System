@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 381 88" width="381" height="88" role="img" aria-label="UDP Vision Console">
+  <title>UDP Vision Console</title>
+  <g stroke-linejoin="round">
+    <path d="M16 68 4 66 14 54 6 47 20 39 13 30 24 20Q43 6 64 17Q90 29 83 54Q77 77 50 79Z" fill="#27529d" stroke="#edf8ff" stroke-width="3"/>
+    <circle cx="46" cy="43" r="29" fill="#4884dc"/>
+    <path d="M45 29 9 24 7 40ZM54 29l29-6 2 14Z" fill="#ffe2a0" stroke="#2552a2" stroke-width="1.5"/>
+    <path d="M43 29h10l6 37H36z" fill="#ffefcc" stroke="#183d74" stroke-width="2"/>
+    <path d="M40.5 39h14l1.5 9H39Zm-3 17h20l1 7H36Z" fill="#ef472a"/>
+    <path d="M42 30V19h12v11Zm-3-11 9-8 9 8ZM48 11V7M38 30h20" stroke="#173870" stroke-width="2.8" fill="#ff7435"/>
+    <path d="M44 21h8v7h-8Z" fill="#ffed77"/>
+    <path d="M9 61h15l8-3h6l5 4 24-3 11-4v7L50 74H17Z" fill="#1c3976"/>
+    <path d="M10 62q5 0 14 4t16 0t16 0t16 0l11-5M25 73q9 4 17 0t15 0t16-1" stroke="#8fe8f3" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M1 43h24M9 50h18M1 55h12" stroke="#ffa12f" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M101 27v22q0 15 12 15t12-15V27 M140 28v35h10q17 0 17-18 0-17-17-17Z M181 63V28h12q13 0 13 11t-13 11h-12" fill="none" stroke="#eef6ff" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M101 27v22q0 15 12 15t12-15V27 M140 28v35h10q17 0 17-18 0-17-17-17Z M181 63V28h12q13 0 13 11t-13 11h-12" fill="none" stroke="#1d458f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M226 27l13 36 13-36 M262 39v24 M290 43q-3-4-9-4-9 0-9 6t10 7q8 1 8 6t-9 6q-6 0-10-4 M301 39v24 M322 39q-11 0-11 12.5t11 12.5q11 0 11-12.5T322 39Z M344 39v24m0-13q0-11 11-11t10 10v14" fill="none" stroke="#eef6ff" stroke-width="10.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M226 27l13 36 13-36 M262 39v24 M290 43q-3-4-9-4-9 0-9 6t10 7q8 1 8 6t-9 6q-6 0-10-4 M301 39v24 M322 39q-11 0-11 12.5t11 12.5q11 0 11-12.5T322 39Z M344 39v24m0-13q0-11 11-11t10 10v14" fill="none" stroke="#4079cc" stroke-width="6.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#ff7a22" stroke="#fcf7e2" stroke-width="1.6"><circle cx="262" cy="27" r="4.7"/><circle cx="301" cy="27" r="4.7"/></g>
+</svg>

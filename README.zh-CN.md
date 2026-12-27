@@ -1,4 +1,10 @@
 <p align="center">
+  <img src="./docs/media/wordmark.svg" width="360" alt="">
+</p>
+
+<h1 align="center">UDP Vision Console</h1>
+
+<p align="center">
   <a href="./README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
 </p>
 
@@ -6,33 +12,34 @@
   <img src="./docs/media/scanlines.webp" width="100%" alt="FPGA 板通过橙色网线发送一幅灯塔图像，接收端把图像行拼成完整画面。">
 </p>
 
+<p align="center">
+  <strong>逐行接收 RGB565，拼出一帧 400 × 400 的画面。</strong><br>
+  先用内置发送器跑一次本地 UDP 回环，检查接收和显示流程，再接入 FPGA。
+</p>
+
+<p align="center">
+  <a href="#快速开始"><strong>运行演示</strong></a> &nbsp;·&nbsp; <a href="docs/BUILDING.md">构建说明</a> &nbsp;·&nbsp; <a href="docs/PROTOCOL.md">协议</a> &nbsp;·&nbsp; <a href="docs/ARCHITECTURE.md">架构</a>
+</p>
+
+## 本地回环
+
+![当前桌面程序运行本地 UDP demo](docs/images/console-demo.png)
+
+*2026-09-30 在 Windows 上用仓库参考图运行 UDP 回环。截图中的计数只反映当时的本机运行情况，板级吞吐量需另行实测。*
+
+> **当前开发版本：`main`。** 最新处理流水线、控制界面、推理功能及仓库整理结果
+> 已从 `Post-Train` 合并到主分支。
+
+## 当前功能
+
 <div align="center">
-
-# UDP Vision Console
-
-**面向 FPGA 图像流的桌面接收、重建与观察工具。**
 
 [![CI](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sanssssssssssssssss/UDP-High-Speed-Image-Receiver-Display-System/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![C++14](https://img.shields.io/badge/C%2B%2B-14-00599C)
 ![Qt Widgets](https://img.shields.io/badge/UI-Qt_Widgets-41CD52)
 
-[开始使用](#快速开始) · [构建说明](docs/BUILDING.md) · [架构](docs/ARCHITECTURE.md) · [协议](docs/PROTOCOL.md) · [参与开发](CONTRIBUTING.md)
-
 </div>
-
-基于 Qt/C++ 的桌面应用，通过 UDP 接收 RGB565 图像流，完成帧重建、图像调节、截图和录像。
-可选的 ONNX 检测在独立线程运行。内置本地 UDP 发送器，没有 FPGA 也能运行完整接收与显示流程。
-
-> **当前开发版本：`main`。** 最新处理流水线、控制界面、推理功能及仓库整理结果
-> 已从 `Post-Train` 合并到主分支。
-
-![当前桌面程序运行本地 UDP demo](docs/images/console-demo.png)
-
-*2026-09-30 从实际 Windows 程序截取，输入为仓库原有参考图片，经本地 UDP 回环发送。
-计数是截图时的瞬时观测，不代表硬件吞吐基准。*
-
-## 当前功能
 
 | 模块 | 已实现内容 |
 | --- | --- |
@@ -140,6 +147,8 @@ Actions 在 **Windows x64 与 Ubuntu 22.04** 构建，检查 UDP 回环、RGB565
 ![历史版本界面](https://github.com/user-attachments/assets/1b500a7e-a768-4983-a153-92b2502a554b)
 
 </details>
+
+[参与开发](CONTRIBUTING.md)
 
 ## 许可
 
